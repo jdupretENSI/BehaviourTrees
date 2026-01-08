@@ -118,12 +118,6 @@ public abstract class NodeLeaf : NodeBase
     private NodeReturnType _returnType;
 }
 
-/// <summary>
-/// Blackboards are key value pairs of information commonly accessible throughout the tree.
-/// </summary>
-public class Blackboard
-{ }
-
 // Leafs do whatever job they need to do and will return the type they managed to achieve
 #region Leaf Methods
 public class IsPlayerVisible : NodeLeaf
