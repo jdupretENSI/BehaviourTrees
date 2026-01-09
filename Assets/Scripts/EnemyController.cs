@@ -1,24 +1,34 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Sphere : MonoBehaviour
+public class EnemyController : MonoBehaviour
 {
     private NodeRoot _root;
     private Transform _sphere;
+    private BlackboardKey _sphereKey;
     
-    private List<Transform> _waypoints = new();
+    private readonly List<Transform> _waypoints = new();
+    private BlackboardKey _waypointsKey;
+    private BlackboardKey _movementKey;
     
-    public Transform Spehre => _sphere;
-    public List<Transform> Waypoints => _waypoints;
+    private readonly Blackboard _blackboard = new();
 
     private void OnEnable()
     {
         _sphere = this.transform;
+        
+        _sphereKey = _blackboard.GetOrRegisterKey("Sphere");
+        _blackboard.SetValue(_sphereKey, _sphere);
+        
+        _movementKey =  _blackboard.GetOrRegisterKey("Moving");
+        _blackboard.SetValue(_movementKey, false);
 
         foreach (var waypoint in GameObject.FindGameObjectsWithTag("Waypoint"))
         {
             _waypoints.Add(waypoint.transform);
         }
+        _waypointsKey = _blackboard.GetOrRegisterKey("Waypoints");
+        _blackboard.SetValue(_waypointsKey, _waypoints);
     }
 
     private void Start()
@@ -31,17 +41,17 @@ public class Sphere : MonoBehaviour
         // Part on Chase
         NodeSequence a = new NodeSequence();
         selector.AddChild(a);
-        NodeLeaf aa = new IsPlayerVisible();
-        NodeLeaf ab = new Chase();
+        NodeLeaf aa = new IsPlayerVisible(_blackboard);
+        NodeLeaf ab = new Chase(_blackboard);
         a.AddChild(aa);
         a.AddChild(ab);
 
         // Part on Patrol
-        NodeLeaf bb = new Patrol();
+        NodeLeaf bb = new Patrol(_blackboard);
         selector.AddChild(bb);
 
         // _root -> selector -> a -> aa
-        //                        -> qb
+        //                        -> ab
         //                   -> bb
     }
 
