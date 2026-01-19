@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Nodes;
 using UnityEngine;
 
 public class EnemyController : MonoBehaviour
@@ -23,7 +24,7 @@ public class EnemyController : MonoBehaviour
         _movementKey =  _blackboard.GetOrRegisterKey("Moving");
         _blackboard.SetValue(_movementKey, false);
 
-        foreach (var waypoint in GameObject.FindGameObjectsWithTag("Waypoint"))
+        foreach (GameObject waypoint in GameObject.FindGameObjectsWithTag("Waypoint"))
         {
             _waypoints.Add(waypoint.transform);
         }

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection;
 
 // Thanks git-amend
 // https://www.youtube.com/watch?v=HNGJ8KOqdYQ
@@ -73,15 +74,15 @@ public class Blackboard
 
     public void Debug() 
     {
-        foreach (var entry in _entries) 
+        foreach (KeyValuePair<BlackboardKey, object> entry in _entries) 
         {
-            var entryType = entry.Value.GetType();
+            Type entryType = entry.Value.GetType();
 
             if (entryType.IsGenericType && entryType.GetGenericTypeDefinition() == typeof(BlackboardEntry<>)) 
             {
-                var valueProperty = entryType.GetProperty("Value");
+                PropertyInfo valueProperty = entryType.GetProperty("Value");
                 if (valueProperty == null) continue;
-                var value = valueProperty.GetValue(entry.Value);
+                object value = valueProperty.GetValue(entry.Value);
                 UnityEngine.Debug.Log($"Key: {entry.Key}, Value: {value}");
             }
         }
@@ -92,7 +93,7 @@ public class Blackboard
     /// </summary>
     public bool TryGetValue<T>(BlackboardKey key, out T value) 
     {
-        if (_entries.TryGetValue(key, out var entry) && entry is BlackboardEntry<T> castedEntry) 
+        if (_entries.TryGetValue(key, out object entry) && entry is BlackboardEntry<T> castedEntry) 
         {
             value = castedEntry.Value;
             return true;
