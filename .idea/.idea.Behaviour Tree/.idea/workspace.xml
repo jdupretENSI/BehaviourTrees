@@ -6,9 +6,11 @@
   <component name="ChangeListManager">
     <list default="true" id="96f8545f-9744-4279-b34f-77bb92c1be6d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Behaviour Tree/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Behaviour Tree/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/New Graph.simpleg" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/New Graph.simpleg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GraphToolkit.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GraphToolkit.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Graph/GraphToRuntime.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Graph/GraphToRuntime.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Graph/GraphToolkit.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Graph/GraphToolkit.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Graph/New Graph.simpleg" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Graph/New Graph.simpleg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Nodes/NodeBase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Nodes/NodeBase.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -129,6 +131,7 @@
       <workItem from="1768818856650" duration="1487000" />
       <workItem from="1768820646776" duration="5603000" />
       <workItem from="1769169055477" duration="450000" />
+      <workItem from="1769172971066" duration="4442000" />
     </task>
     <servers />
   </component>

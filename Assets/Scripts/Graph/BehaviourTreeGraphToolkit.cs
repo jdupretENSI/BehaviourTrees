@@ -45,6 +45,10 @@ namespace Graph
         {
             context.AddInputPort<NodeBase>("Input").WithDisplayName("Parent").Build();
         }
+        protected override void OnDefineOptions(IOptionDefinitionContext context)
+        {
+            context.AddOption<String>("").WithDisplayName("Leaf Name").Build();
+        }
     }
 
     [Serializable]
@@ -139,6 +143,11 @@ namespace Graph
         {
             context.AddOutputPort<NodeBase>("Output").WithDisplayName("Child")
                 .WithConnectorUI(PortConnectorUI.Arrowhead).Build();
+        }
+
+        protected override void OnDefineOptions(IOptionDefinitionContext context)
+        {
+            context.AddOption<String>("").WithDisplayName("Tree Name").Delayed();
         }
     }
 }

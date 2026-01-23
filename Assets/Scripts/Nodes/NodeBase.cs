@@ -1,6 +1,3 @@
-
-
-
 // A Node tree consists of a Root, Control Nodes and Leafs
 
 namespace Nodes
