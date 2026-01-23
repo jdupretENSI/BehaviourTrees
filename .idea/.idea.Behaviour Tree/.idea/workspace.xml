@@ -6,17 +6,9 @@
   <component name="ChangeListManager">
     <list default="true" id="96f8545f-9744-4279-b34f-77bb92c1be6d" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Behaviour Tree/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Behaviour Tree/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Blackboard.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Blackboard.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/ComputeFN1aHash.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/ComputeFN1aHash.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyController.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EnemyController.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/NodeBase.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/NodeBase.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/New Graph.simpleg" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/New Graph.simpleg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GraphToolkit.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GraphToolkit.cs.meta" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +23,9 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Controllers/PlayerController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Graph/GraphToRuntime.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.graphtoolkit@d558729b58df/GraphToolkitEditor/Samples/SampleDependencyImporter.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.graphtoolkit@d558729b58df/GraphToolkitPublic/Graph/Graph.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.graphtoolkit@d558729b58df/GraphToolkitPublic/Implementation/Nodes/UserNodes/IUserNodeModelImp.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="ProjectColorInfo">{
@@ -130,6 +125,10 @@
       <workItem from="1767947414096" duration="17539000" />
       <workItem from="1768466564122" duration="13467000" />
       <workItem from="1768490627736" duration="655000" />
+      <workItem from="1768812784229" duration="3463000" />
+      <workItem from="1768818856650" duration="1487000" />
+      <workItem from="1768820646776" duration="5603000" />
+      <workItem from="1769169055477" duration="450000" />
     </task>
     <servers />
   </component>
