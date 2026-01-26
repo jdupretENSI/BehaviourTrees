@@ -135,6 +135,29 @@ namespace Graph
         }
     }
 
+    [Serializable]
+    internal class Inverter : Node
+    {
+        protected override void OnDefinePorts(IPortDefinitionContext context)
+        {
+            context.AddInputPort<NodeBase>("Input").WithDisplayName("Out").Build();
+            
+            context.AddOutputPort<NodeBase>("Output").WithDisplayName("In").Build();
+        }
+
+    }
+    [Serializable]
+    internal class Timer : Node
+    {
+        protected override void OnDefinePorts(IPortDefinitionContext context)
+        {
+            context.AddInputPort<NodeBase>("Input").Build();
+            
+            context.AddOutputPort<NodeBase>("Output").Build();
+        }
+
+    }
+
 
     [Serializable]
     internal class Root : Node
